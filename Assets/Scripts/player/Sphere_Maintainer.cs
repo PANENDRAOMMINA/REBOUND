@@ -47,7 +47,8 @@ public class Sphere_Maintainer : MonoBehaviour
         {
             if (SceneManager.GetActiveScene().buildIndex >= 0)
             { 
-                if (FindObjectOfType<Checkpoint>() == null) {
+                if (FindObjectOfType<Checkpoint>() == null) 
+                {
                     GameObject sphere = Instantiate(Prefab_Sphere, initial_position, Quaternion.identity);
                     sphere.GetComponent<Sphere>().mouse = mouse;
                     sphere.GetComponent<Sphere>().count_text = count_text;
@@ -101,7 +102,7 @@ public class Sphere_Maintainer : MonoBehaviour
         }
         if (Input.GetKeyDown(KeyCode.Escape))
         {
-            if (SceneManager.GetActiveScene().buildIndex > 0 &&!FindObjectOfType<Win_Stone>().win)
+            if (SceneManager.GetActiveScene().buildIndex > 0 && !FindObjectOfType<Win_Stone>().win)
             {
                 Cursor.visible = true;
                 Cursor.lockState = CursorLockMode.None;

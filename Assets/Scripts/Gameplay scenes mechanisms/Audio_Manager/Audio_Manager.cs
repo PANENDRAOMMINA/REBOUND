@@ -1,3 +1,8 @@
+
+/*
+ Handles the Audio slider values such as exposed data 
+ 
+ */
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;

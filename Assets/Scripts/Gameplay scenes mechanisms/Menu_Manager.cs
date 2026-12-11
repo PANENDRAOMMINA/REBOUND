@@ -1,3 +1,6 @@
+
+
+
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -6,8 +9,7 @@ using UnityEngine.SceneManagement;
 
 public class Menu_Manager : MonoBehaviour
 {
-   
-
+    // enabling and disable cursors
     private void Awake()
     {
         if (SceneManager.GetActiveScene().buildIndex == 0 || SceneManager.GetActiveScene().buildIndex > 4)
@@ -16,6 +18,7 @@ public class Menu_Manager : MonoBehaviour
             Cursor.visible = true;
     }
 
+   
     public void Game_to_menu()
     {
         SceneManager.LoadScene("Levels scene");
@@ -36,7 +39,5 @@ public class Menu_Manager : MonoBehaviour
     {
         SceneManager.LoadScene("Main Menu");
         Time.timeScale = 1f;
-        
-       
     }
 }

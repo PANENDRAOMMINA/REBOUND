@@ -5,16 +5,14 @@ using System;
 
 public class Laser_Beam 
 {
+
     Vector3 pos, dir;
 
     GameObject laserobj;
     LineRenderer laser;
     List<Vector3> laserIndices = new List<Vector3>();
 
-    
-
-   
-
+   //Creating a laser beam 
    public Laser_Beam(Vector3 pos,Vector3 dir,Material material,int length)
    {
         this.laser = new LineRenderer();
@@ -33,6 +31,7 @@ public class Laser_Beam
         Cast_Ray(pos,dir,laser,length);
    }
 
+    //Casting a ray from the sphere 
     void Cast_Ray(Vector3 pos,Vector3 dir,LineRenderer laser,int length)
     {
         laserIndices.Add(pos);

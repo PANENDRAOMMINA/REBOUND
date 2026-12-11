@@ -1,3 +1,9 @@
+/*
+ Audio_sounds.cs 
+stores all the sounds and create the 
+ 
+ */
+
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;

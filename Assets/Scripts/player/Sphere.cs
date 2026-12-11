@@ -130,6 +130,7 @@ public class Sphere : Rotation_Handler
     }
     public void Tune_the_force()
     {
+        // Tuning the force from 0 to 1 and 1 to 0.
         if (Fill_Amount.fillAmount < 1 && increase_force)
         {
             Fill_Amount.fillAmount += Time.deltaTime;

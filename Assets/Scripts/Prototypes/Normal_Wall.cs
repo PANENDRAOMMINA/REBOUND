@@ -22,7 +22,7 @@ public class Normal_Wall : MonoBehaviour
             var speed = last_velocity.magnitude;
             var direction = Vector3.Reflect(last_velocity.normalized,collision.contacts[0].normal);
             FindObjectOfType<Audio_sounds>().Play("Bounce");
-            FindObjectOfType<Sphere>().GetComponent<Rigidbody>().velocity=direction*Mathf.Max(speed,0f);
-         }
+            FindObjectOfType<Sphere>().GetComponent<Rigidbody>().velocity = direction*Mathf.Max(speed,0f);
+        }
     }
 }
