@@ -13,6 +13,12 @@ A 2.5D maze ball adventure game made in Unity (2021). Aim with the mouse, charge
 | **Panendra Ommina** | Programmer: all gameplay code in C# |
 | **Gaurav** | Level design, game design, art & assets, audio |
 
+## How I built this
+
+- **All gameplay code in this repository was written by me in 2021**, as the programmer in a team of two (Gaurav handled level design, game design, art and audio).
+- In 2026 I went back and added comments and notes to my scripts myself.
+- **This README was written with help from Claude** (Anthropic's AI assistant), which is why its commit lists Claude as a co-author. No game code in this repository was written by AI.
+
 ## Controls
 
 | Input | Action |
